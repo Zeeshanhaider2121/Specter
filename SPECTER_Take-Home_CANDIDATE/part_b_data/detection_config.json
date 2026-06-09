@@ -1,0 +1,108 @@
+{
+  "config_version": "2026-05-10",
+  "active_config_version_for_alerts": "2026-05-01",
+  "provenance_note": "Event tables are RAW telemetry before pre-detection exclusions. alerts.csv was generated under the ACTIVE config (2026-05-01). Items with status='proposed'/enabled=false are under review and have NOT executed yet \u2014 which is why current alerts do not reflect them.",
+  "static_rules": [
+    {
+      "id": "rule_scheduled_task_any",
+      "description": "Alert on ANY scheduled task creation (4698)",
+      "logic": "event_code == 4698",
+      "severity": "low",
+      "enabled": true,
+      "status": "active",
+      "pipeline_stage": "detection",
+      "effective_from": "2026-05-01"
+    },
+    {
+      "id": "rule_smb_volume",
+      "description": "Alert on high SMB byte volume",
+      "logic": "protocol == 'SMB' and bytes_out_sum_1h > 5e6",
+      "severity": "low",
+      "enabled": true,
+      "status": "active",
+      "pipeline_stage": "detection",
+      "effective_from": "2026-05-01"
+    },
+    {
+      "id": "rule_large_egress",
+      "description": "Alert on large outbound transfer",
+      "logic": "protocol == 'HTTP' and bytes_out > 1e9 and dest_ip not in internal",
+      "severity": "medium",
+      "enabled": true,
+      "status": "active",
+      "pipeline_stage": "detection",
+      "effective_from": "2026-05-01"
+    },
+    {
+      "id": "rule_failed_logon_burst",
+      "description": "Alert on >=10 failed logons / 5min, grouped by username",
+      "logic": "event_code == 4625 count>=10 per 5min GROUP BY username",
+      "severity": "medium",
+      "enabled": true,
+      "status": "active",
+      "pipeline_stage": "detection",
+      "effective_from": "2026-05-01"
+    },
+    {
+      "id": "rule_priv_abuse_4672",
+      "description": "Alert on privilege assignment (4672)",
+      "logic": "event_code == 4672",
+      "severity": "medium",
+      "enabled": false,
+      "status": "proposed",
+      "pipeline_stage": "detection",
+      "effective_from": null
+    }
+  ],
+  "thresholds": {
+    "ueba_offhours_privileged": 0.7,
+    "ueba_svc_interactive": 0.6,
+    "ueba_rare_host": 0.55,
+    "ueba_baseline_dev": 0.75,
+    "mm_priv_then_exec": 0.65,
+    "ueba_data_staging": 0.55,
+    "mm_stage_then_egress": 0.65
+  },
+  "exclusions_pre_detection": [
+    {
+      "id": "excl_subnet_10_0_9",
+      "description": "Drop ALL events from subnet 10.0.9.0/24 before scoring",
+      "scope": "src_ip in 10.0.9.0/24",
+      "enabled": false,
+      "status": "proposed",
+      "pipeline_stage": "pre_detection",
+      "effective_from": null
+    },
+    {
+      "id": "excl_known_scanner",
+      "description": "Drop vuln-scanner host events",
+      "scope": "src_ip == 10.0.1.9",
+      "enabled": true,
+      "status": "active",
+      "pipeline_stage": "pre_detection",
+      "effective_from": "2026-04-01"
+    }
+  ],
+  "suppressions_post_detection": [
+    {
+      "id": "supp_smb_backup",
+      "description": "Suppress rule_smb_volume alerts for svc-backup on BKP-01",
+      "scope": "rule == 'rule_smb_volume' and entity_id == 'svc-backup' and host == 'BKP-01'",
+      "enabled": false,
+      "status": "proposed",
+      "pipeline_stage": "post_detection",
+      "effective_from": null
+    }
+  ],
+  "allowlists": [
+    {
+      "id": "allow_admin_dc",
+      "description": "Allowlist admin-it1 on domain controllers",
+      "scope": "entity_id == 'admin-it1' and host in ('DC-01','DC-02')",
+      "enabled": false,
+      "status": "proposed",
+      "pipeline_stage": "pre_detection",
+      "effective_from": null
+    }
+  ]
+}

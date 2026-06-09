@@ -1,0 +1,16 @@
+field,pipeline_stage,available_at_scoring,notes
+record_id,ingest,no,Opaque row identifier. Not a feature.
+observation_week,ingest,yes,Coarse time index of the observation.
+feat_sig_1,ingest,yes,Telemetry-derived signal (real-time).
+feat_sig_2,ingest,yes,Telemetry-derived signal (real-time).
+feat_sig_3,ingest,yes,Telemetry-derived signal (real-time).
+feat_sig_4,ingest,yes,Telemetry-derived signal (real-time).
+feat_cat_a,ingest,yes,Categorical attribute available at event time.
+feat_cat_b,ingest,yes,Region attribute available at event time.
+feat_noise_1,ingest,yes,Telemetry-derived signal (real-time).
+feat_noise_2,ingest,yes,Telemetry-derived signal (real-time).
+feat_noise_3,ingest,yes,Telemetry-derived signal (real-time).
+feat_noise_4,ingest,yes,Telemetry-derived signal (real-time).
+analyst_disposition_code,post_adjudication,no,"Analyst's verdict, recorded AFTER a case is reviewed and closed."
+ticket_created_after_alert,post_adjudication,no,Whether a ticket was opened AFTER the alert fired.
+label,label,no,Target. Set during adjudication.

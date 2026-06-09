@@ -1,0 +1,13 @@
+[project]
+name = "specter"
+version = "0.1.0"
+description = "Add a short description here"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"   # ← Changed
+dependencies = [
+    "ipykernel>=7.2.0",
+    "pandas",
+    "seaborn",
+    "pycaret>=3.3.0",
+    "scikit-learn>=1.4.0,<1.5.0",
+]

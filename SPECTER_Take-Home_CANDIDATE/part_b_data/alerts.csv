@@ -1,0 +1,49 @@
+alert_id,timestamp,engine,rule,entity_id,host,score,severity,evidence,suppressed
+A0011,2026-05-01 12:00:02,rule,rule_scheduled_task_any,u024,WKS-001,0.5,low,scheduled task created (4698),0
+A0012,2026-05-01 12:00:28,rule,rule_scheduled_task_any,u001,WKS-009,0.5,low,scheduled task created (4698),0
+A0010,2026-05-01 12:00:33,rule,rule_scheduled_task_any,u010,WKS-009,0.5,low,scheduled task created (4698),0
+A0009,2026-05-01 12:00:47,rule,rule_scheduled_task_any,u009,WKS-003,0.5,low,scheduled task created (4698),0
+A0013,2026-05-02 12:00:02,rule,rule_scheduled_task_any,u021,WKS-008,0.5,low,scheduled task created (4698),0
+A0016,2026-05-02 12:00:26,rule,rule_scheduled_task_any,u014,WKS-008,0.5,low,scheduled task created (4698),0
+A0015,2026-05-02 12:00:31,rule,rule_scheduled_task_any,u004,WKS-004,0.5,low,scheduled task created (4698),0
+A0014,2026-05-02 12:00:56,rule,rule_scheduled_task_any,u017,WKS-009,0.5,low,scheduled task created (4698),0
+A0018,2026-05-03 12:00:20,rule,rule_scheduled_task_any,u020,WKS-005,0.5,low,scheduled task created (4698),0
+A0017,2026-05-03 12:00:43,rule,rule_scheduled_task_any,u005,WKS-007,0.5,low,scheduled task created (4698),0
+A0019,2026-05-04 12:00:46,rule,rule_scheduled_task_any,u021,WKS-001,0.5,low,scheduled task created (4698),0
+A0020,2026-05-04 12:00:55,rule,rule_scheduled_task_any,u024,WKS-002,0.5,low,scheduled task created (4698),0
+A0022,2026-05-05 12:00:37,rule,rule_scheduled_task_any,u021,WKS-005,0.5,low,scheduled task created (4698),0
+A0023,2026-05-05 12:00:43,rule,rule_scheduled_task_any,u012,WKS-001,0.5,low,scheduled task created (4698),0
+A0021,2026-05-05 12:00:53,rule,rule_scheduled_task_any,u022,WKS-007,0.5,low,scheduled task created (4698),0
+A0026,2026-05-06 12:00:05,rule,rule_scheduled_task_any,u019,WKS-005,0.5,low,scheduled task created (4698),0
+A0024,2026-05-06 12:00:24,rule,rule_scheduled_task_any,u022,WKS-007,0.5,low,scheduled task created (4698),0
+A0025,2026-05-06 12:00:27,rule,rule_scheduled_task_any,u003,WKS-006,0.5,low,scheduled task created (4698),0
+A0027,2026-05-07 12:00:12,rule,rule_scheduled_task_any,u007,WKS-010,0.5,low,scheduled task created (4698),0
+A0028,2026-05-07 12:00:57,rule,rule_scheduled_task_any,u021,WKS-007,0.5,low,scheduled task created (4698),0
+A0030,2026-05-08 12:00:05,rule,rule_scheduled_task_any,u014,WKS-007,0.5,low,scheduled task created (4698),0
+A0029,2026-05-08 12:00:15,rule,rule_scheduled_task_any,u023,WKS-004,0.5,low,scheduled task created (4698),0
+A0031,2026-05-09 12:00:33,rule,rule_scheduled_task_any,u021,WKS-004,0.5,low,scheduled task created (4698),0
+A0032,2026-05-09 12:00:41,rule,rule_scheduled_task_any,u024,WKS-006,0.5,low,scheduled task created (4698),0
+A0002,2026-05-09 14:00:22,ueba,ueba_svc_interactive,svc-sql,WKS-007,0.66,medium,service account interactive logon (logon_type=2),0
+A0001,2026-05-10 02:00:12,ueba,ueba_offhours_privileged,admin-it1,DC-01,0.78,medium,off-hours privileged logon on domain controller (7h from baseline),0
+A0004,2026-05-10 11:00:09,ueba,ueba_rare_host,u050-moved,FILE-01,0.59,low,rare host access for entity (no prior logon to FILE-01),0
+A0036,2026-05-10 12:00:37,rule,rule_scheduled_task_any,u024,WKS-003,0.5,low,scheduled task created (4698),0
+A0034,2026-05-10 12:00:37,rule,rule_scheduled_task_any,u022,WKS-003,0.5,low,scheduled task created (4698),0
+A0035,2026-05-10 12:00:58,rule,rule_scheduled_task_any,u025,WKS-001,0.5,low,scheduled task created (4698),0
+A0033,2026-05-10 12:00:59,rule,rule_scheduled_task_any,u001,WKS-001,0.5,low,scheduled task created (4698),0
+A0003,2026-05-11 01:00:31,micromodel,mm_priv_then_exec,admin-it1,FILE-01,0.71,medium,privileged logon followed by process execution (4672->4688),0
+A0038,2026-05-11 12:00:23,rule,rule_scheduled_task_any,u014,WKS-006,0.5,low,scheduled task created (4698),0
+A0039,2026-05-11 12:00:36,rule,rule_scheduled_task_any,u019,WKS-006,0.5,low,scheduled task created (4698),0
+A0037,2026-05-11 12:00:42,rule,rule_scheduled_task_any,u021,WKS-004,0.5,low,scheduled task created (4698),0
+A0005,2026-05-12 01:00:44,rule,rule_smb_volume,svc-backup,BKP-01,0.55,low,high-volume SMB activity,0
+A0040,2026-05-12 12:00:04,rule,rule_scheduled_task_any,u002,WKS-009,0.5,low,scheduled task created (4698),0
+A0041,2026-05-12 12:00:12,rule,rule_scheduled_task_any,u009,WKS-010,0.5,low,scheduled task created (4698),0
+A0045,2026-05-13 12:00:15,rule,rule_scheduled_task_any,u022,WKS-001,0.5,low,scheduled task created (4698),0
+A0042,2026-05-13 12:00:25,rule,rule_scheduled_task_any,u008,WKS-004,0.5,low,scheduled task created (4698),0
+A0044,2026-05-13 12:00:26,rule,rule_scheduled_task_any,u012,WKS-004,0.5,low,scheduled task created (4698),0
+A0043,2026-05-13 12:00:29,rule,rule_scheduled_task_any,u022,WKS-007,0.5,low,scheduled task created (4698),0
+A0006,2026-05-13 22:00:59,ueba,ueba_data_staging,u012,WKS-002,0.58,low,internal SMB staging burst,0
+A0007,2026-05-13 23:00:18,rule,rule_large_egress,u012,WKS-002,0.62,medium,large outbound transfer to external host,0
+A0008,2026-05-13 23:00:39,micromodel,mm_stage_then_egress,u012,WKS-002,0.69,medium,staging-then-egress sequence detected,0
+A0047,2026-05-14 12:00:00,rule,rule_scheduled_task_any,u013,WKS-004,0.5,low,scheduled task created (4698),0
+A0048,2026-05-14 12:00:36,ueba,ueba_baseline_dev,u900-new,WKS-005,0.81,high,anomalous behavior vs baseline (entity has 3 observations),0
+A0046,2026-05-14 12:00:38,rule,rule_scheduled_task_any,u012,WKS-007,0.5,low,scheduled task created (4698),0

@@ -1,0 +1,2 @@
+window_id,host,start,end,approved_by,change_ticket,description
+MW-2026-0512,FILE-01,2026-05-11 00:00:00,2026-05-11 03:00:00,change-board,CHG-4471,Monthly patching / Windows Update on FILE-01
